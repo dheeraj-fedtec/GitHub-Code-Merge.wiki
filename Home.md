@@ -7,7 +7,7 @@ This guide explains how to safely merge two GitHub repositories that have simila
 
 ## Repositories
 
-- **Your repository (Fedtec-LLC)**  
+- **Our repository (Fedtec-LLC)**  
   `git@github.com:Fedtec-LLC/fa-americorps-users.git`
 
 - **Upstream repository (Americorps)**  
@@ -42,7 +42,7 @@ git remote add americorps git@github.com:Americorps/fa-americorps-users.git
 git fetch americorps
 ```
 
-### 3. Backup Your `dev` Branch (Optional but Recommended)
+### 3. Backup Your `dev` Branch (Just in case)
 Create a backup branch in case anything goes wrong:
 
 ```bash
@@ -112,13 +112,6 @@ git push americorps dev
 | Merge branches | `git merge americorps/dev --allow-unrelated-histories` |
 | Resolve conflicts | Manually fix, then `git add .` + `git commit` |
 | Push result | `git push origin dev` or `git push americorps dev` |
-
----
-
-## Notes
-- This method **preserves history** from both repositories.
-- Avoid using `--force` unless absolutely necessary.
-- You can use a merge strategy like `-X theirs` to reduce conflicts, but manual conflict resolution is still often required.
 
 ---
 
