@@ -100,6 +100,18 @@ Or push to the upstream Americorps repo (if you have permission):
 git push americorps dev
 ```
 
+### 7. Pull Before Pushing (Best Practice Going Forward)
+To avoid future merge conflicts and keep the repositories in sync:
+
+```bash
+git pull americorps dev
+# resolve any conflicts if prompted
+
+git push americorps dev
+```
+
+This ensures you always merge upstream changes before pushing new ones.
+
 ---
 
 ## Summary Table
@@ -112,6 +124,7 @@ git push americorps dev
 | Merge branches | `git merge americorps/dev --allow-unrelated-histories` |
 | Resolve conflicts | Manually fix, then `git add .` + `git commit` |
 | Push result | `git push origin dev` or `git push americorps dev` |
+| Pull before pushing | `git pull americorps dev` before `git push` |
 
 ---
 
