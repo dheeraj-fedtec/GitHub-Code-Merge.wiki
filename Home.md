@@ -5,7 +5,7 @@ This guide explains how to safely merge two GitHub repositories that have simila
 
 ---
 
-## Repositories
+## Exmaple Repositories
 
 - **Our repository (Fedtec-LLC)**  
   `git@github.com:Fedtec-LLC/fa-americorps-users.git`
